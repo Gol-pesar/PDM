@@ -1,0 +1,43 @@
+{
+  "app": "PalaNG",
+  "version": 1,
+  "exportedAtMs": 1796317050351,
+  "activeProfileId": "bcbd23fe-801d-4c5a-b58a-124f7ad50945",
+  "tunnelMode": "vpn_and_socks5",
+  "allowLan": false,
+  "bypassIran": false,
+  "autoReconnect": true,
+  "autoFailover": false,
+  "perAppMode": "all",
+  "perAppPackages": [],
+  "themePref": "system",
+  "colorTheme": "pumpkin",
+  "lang": "fa",
+  "upstreamProxy": {
+    "enabled": false,
+    "type": "http",
+    "host": "",
+    "port": 8080,
+    "username": "",
+    "password": ""
+  },
+  "subscriptions": [],
+  "profiles": [
+    {
+      "id": "bcbd23fe-801d-4c5a-b58a-124f7ad50945",
+      "name": "my-worker2 Config",
+      "uuid": "1234",
+      "workerHost": "my-worker2.iliaparsa098.workers.dev",
+      "workerUrl": "wss:\/\/my-worker2.iliaparsa098.workers.dev\/",
+      "cleanIp": "",
+      "useCleanIp": false,
+      "socksPort": 40446,
+      "subprotocol": "chat.v2, chat, superchat, echo",
+      "dnsServer": "1.1.1.1",
+      "protocol": "amir2",
+      "proxyIp": "172.104.129.12",
+      "proxyDomain": "Bpb.yousef.isegaro.com",
+      "subscriptionId": ""
+    }
+  ]
+}
